@@ -12,3 +12,10 @@ db.sqlite3
 # Media and Static (esli nuzhno sobirat na servere)
 media/
 staticfiles/
+.venv/
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+media/
